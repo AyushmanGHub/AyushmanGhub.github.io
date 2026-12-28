@@ -1,14 +1,35 @@
 # Ayushman Anupam – Portfolio Website
 
-🌐 https://ayushmanghub.github.io/
+Live site: https://ayushmanghub.github.io/
 
+This is my personal portfolio website showcasing my work in Data Science, AI Systems, and Quantitative Modeling. It highlights my featured projects, technical skills, resume, and interactive AI portfolio assistant (**ResAgent**).
 
-This is my personal portfolio website showcasing my work in Data Science, AI Systems, and Quantitative Modeling. The website highlights my projects, technical skills, and provides access to my resume and interactive AI applications.
+## Structure
 
-### Overview
+```text
+src/
+  index.html             # HTML shell
+  index.jsx              # React entry point
+  App.jsx                # Root layout component
+  styles.css             # Global theme and responsive styles
+  data/
+    siteData.js          # Site config, navigation, bio, skills, and projects
+  components/
+    Header.jsx           # Fixed top navigation bar
+    Home.jsx             # Hero section and resume button
+    About.jsx            # About summary and skills list
+    Projects.jsx         # Responsive grid of featured projects
+    Footer.jsx           # Contact section, ResAgent CTA, and social links
+  images/
+    socials/             # Email, GitHub, and LinkedIn SVG icons
+```
 
-The portfolio is built using React and bundled with Parcel. It presents my work in areas such as machine learning, time series analysis, quantitative finance, and agentic AI systems.
+## Scripts
 
-It also includes a link to my Streamlit-based interactive portfolio application featuring a smart AI resume assistant called "ResAgent".
-
-
+```bash
+npm start       # Start Parcel dev server
+npm run build   # Build production bundle to dist/
+npm run lint    # Run ESLint across src/
+npm run format  # Format source files with Prettier
+npm run deploy  # Build and publish dist/ to the gh-pages branch
+```

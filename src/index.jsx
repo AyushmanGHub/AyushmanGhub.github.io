@@ -1,5 +1,5 @@
 /**
- * Entry point of application, where App is rendered within the div with the id of "app" 
+ * Application entry point.
  */
 
 import React from "react";
@@ -9,4 +9,8 @@ import App from "./App";
 
 const container = document.getElementById("app");
 const root = createRoot(container);
-root.render(<App />);
+root.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);

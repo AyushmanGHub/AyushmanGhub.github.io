@@ -1,11 +1,13 @@
 {
   "name": "ayushman-anupam-portfolio",
   "version": "1.0.0",
-  "description": "Ayushman Anupam",
+  "description": "Personal portfolio website for Ayushman Anupam",
   "source": "src/index.html",
   "scripts": {
     "start": "parcel",
     "build": "parcel build",
+    "lint": "eslint src --ext .js,.jsx",
+    "format": "prettier --write \"src/**/*.{js,jsx,css,html}\"",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
@@ -16,6 +18,7 @@
   "author": "Ayushman Anupam",
   "license": "MIT",
   "dependencies": {
+    "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
@@ -26,7 +29,6 @@
     "eslint-plugin-prettier": "^4.2.1",
     "eslint-plugin-react": "^7.31.7",
     "gh-pages": "^5.0.0",
-    "html-webpack-plugin": "^5.5.0",
     "parcel": "^2.7.0",
     "prettier": "^2.7.1",
     "process": "^0.11.10"
